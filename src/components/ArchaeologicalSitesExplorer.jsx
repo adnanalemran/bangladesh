@@ -3,14 +3,24 @@
 
 import { useState } from "react";
 
-export default function ArchaeologicalSitesExplorer({ sites }) {
+export default function ArchaeologicalSitesExplorer({ sites = [] }) {
   const [selectedSiteIndex, setSelectedSiteIndex] = useState(0);
-  const currentSite = sites[selectedSiteIndex] || sites[0];
+  const safeSites = Array.isArray(sites) ? sites : [];
+
+  if (safeSites.length === 0) {
+    return (
+      <div className="sites-explorer-empty" style={{ padding: "1.5rem", background: "rgba(255,255,255,0.02)", borderRadius: "8px", border: "1px dashed var(--border-color, #444)" }}>
+        <p style={{ margin: 0, opacity: 0.8 }}>এই পর্বের জন্য নির্দিষ্ট প্রত্নতাত্ত্বিক সাইটের বিস্তারিত তালিকা সংকলিত হচ্ছে।</p>
+      </div>
+    );
+  }
+
+  const currentSite = safeSites[selectedSiteIndex] || safeSites[0];
 
   return (
     <div className="sites-explorer">
       <div className="sites-tabs" role="tablist" aria-label="প্রত্নতাত্ত্বিক সাইটসমূহ">
-        {sites.map((site, idx) => (
+        {safeSites.map((site, idx) => (
           <button
             key={site.nameEn}
             role="tab"
