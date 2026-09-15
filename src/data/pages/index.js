@@ -6,6 +6,11 @@ import bronzeAgeData from "./bronzeAgeData";
 import ironAgeData from "./ironAgeData";
 import vangaData from "./vangaData";
 import northernCultureData from "./northernCultureData";
+import gangaridaiData from "./gangaridaiData";
+import nandaDynastyData from "./nandaDynastyData";
+import mauryaEmpireData from "./mauryaEmpireData";
+import samatataKingdomData from "./samatataKingdomData";
+import shungaKushanData from "./shungaKushanData";
 
 const pagesMap = {
   [neolithicData.slug]: neolithicData,
@@ -13,6 +18,11 @@ const pagesMap = {
   [ironAgeData.slug]: ironAgeData,
   [vangaData.slug]: vangaData,
   [northernCultureData.slug]: northernCultureData,
+  [gangaridaiData.slug]: gangaridaiData,
+  [nandaDynastyData.slug]: nandaDynastyData,
+  [mauryaEmpireData.slug]: mauryaEmpireData,
+  [samatataKingdomData.slug]: samatataKingdomData,
+  [shungaKushanData.slug]: shungaKushanData,
 };
 
 export function getPageBySlug(slug) {
