@@ -3,10 +3,16 @@
 
 import neolithicData from "./neolithicData";
 import bronzeAgeData from "./bronzeAgeData";
+import ironAgeData from "./ironAgeData";
+import vangaData from "./vangaData";
+import northernCultureData from "./northernCultureData";
 
 const pagesMap = {
   [neolithicData.slug]: neolithicData,
   [bronzeAgeData.slug]: bronzeAgeData,
+  [ironAgeData.slug]: ironAgeData,
+  [vangaData.slug]: vangaData,
+  [northernCultureData.slug]: northernCultureData,
 };
 
 export function getPageBySlug(slug) {

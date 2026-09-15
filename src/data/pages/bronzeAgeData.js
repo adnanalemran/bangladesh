@@ -491,7 +491,7 @@ const bronzeAgeData = {
   // ২১. গবেষণার সত্যতা ও উৎস সারণী (Source Transparency Table)
   navigation: {
     prev: { name: "নব্যপ্রস্তর যুগ", slug: "neolithic-bengal", date: "৭৬০০ – ৩৩০০ খ্রিস্টপূর্বাব্দ" },
-    next: { name: "পুণ্ড্র রাজ্য", slug: "pundra-kingdom", date: "১২৮০ – ৩০০ খ্রিস্টপূর্বাব্দ" },
+    next: { name: "লৌহ যুগ", slug: "iron-age-bengal", date: "১২০০ – ২০০ খ্রিস্টপূর্বাব্দ" },
   },
   sourceTransparency: [
     {
