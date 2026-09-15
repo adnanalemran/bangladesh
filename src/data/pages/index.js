@@ -15,6 +15,8 @@ import southwestSilkRoadData from "./southwestSilkRoadData";
 import indoRomanTradeData from "./indoRomanTradeData";
 import guptaEmpireData from "./guptaEmpireData";
 import kamarupaKingdomData from "./kamarupaKingdomData";
+import jaintiaKingdomData from "./jaintiaKingdomData";
+import gaudaKingdomData from "./gaudaKingdomData";
 
 const pagesMap = {
   [neolithicData.slug]: neolithicData,
@@ -31,6 +33,8 @@ const pagesMap = {
   [indoRomanTradeData.slug]: indoRomanTradeData,
   [guptaEmpireData.slug]: guptaEmpireData,
   [kamarupaKingdomData.slug]: kamarupaKingdomData,
+  [jaintiaKingdomData.slug]: jaintiaKingdomData,
+  [gaudaKingdomData.slug]: gaudaKingdomData,
 };
 
 export function getPageBySlug(slug) {
