@@ -1503,6 +1503,22 @@
   color: var(--accent-gold);
 }
 
+.btn-next-highlight {
+  border-color: rgba(229, 169, 81, 0.6);
+  color: var(--accent-gold);
+  background: rgba(229, 169, 81, 0.12);
+}
+
+.btn-next-highlight:hover {
+  background: var(--accent-gold);
+  color: #0c0e14;
+  border-color: var(--accent-gold);
+}
+
+.home-center-btn {
+  opacity: 0.85;
+}
+
 .footer-next-hint {
   font-size: 14px;
   color: var(--text-muted);

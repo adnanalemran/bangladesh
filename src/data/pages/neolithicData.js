@@ -503,6 +503,10 @@ const neolithicData = {
   },
 
   // ২১. গবেষণার সত্যতা ও উৎস সারণী (Source Transparency Table)
+  navigation: {
+    prev: null,
+    next: { name: "ব্রোঞ্জ যুগ", slug: "bronze-age-bengal", date: "৩৩০০ – ১২০০ খ্রিস্টপূর্বাব্দ" },
+  },
   sourceTransparency: [
     {
       name: "বাংলাপিডিয়া (Banglapedia)",

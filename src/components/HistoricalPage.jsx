@@ -524,12 +524,25 @@ export default function HistoricalPage() {
       {/* ফুটার নেভিগেশন */}
       <footer className="page-article-footer">
         <div className="footer-nav-between">
-          <Link to="/" className="btn-secondary">
-            ← সম্পূর্ণ সময়রেখায় ফিরে যান
+          {pageData.navigation?.prev ? (
+            <Link to={`/history/${pageData.navigation.prev.slug}`} className="btn-secondary">
+              &larr; পূর্ববর্তী: {pageData.navigation.prev.name}
+            </Link>
+          ) : (
+            <Link to="/" className="btn-secondary">
+              &larr; সম্পূর্ণ সময়রেখায় ফিরে যান
+            </Link>
+          )}
+
+          <Link to="/" className="btn-secondary home-center-btn">
+            🏛️ সময়রেখা সূচি
           </Link>
-          <div className="footer-next-hint">
-            পরবর্তী যুগ: <strong>ব্রোঞ্জ যুগ (৩৩০০ – ১২০০ খ্রিস্টপূর্বাব্দ)</strong>
-          </div>
+
+          {pageData.navigation?.next && (
+            <Link to={`/history/${pageData.navigation.next.slug}`} className="btn-secondary btn-next-highlight">
+              পরবর্তী: {pageData.navigation.next.name} &rarr;
+            </Link>
+          )}
         </div>
       </footer>
     </article>
